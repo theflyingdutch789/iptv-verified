@@ -1,8 +1,8 @@
-run 100 started 2026-12-15T22:20:59+00:00 took 12.1 min; 11525 unique urls
-entries=11525 kept=7240 (63%) slow=849 (7%) dead=3436 (30%)
-kept: startup p50=1.12s p90=3.01s | ratio p50=10.0x p90=83.8x | kinds={'hls': 7086, 'dash': 55, 'direct': 99}
-slow: startup>=4s 672, ratio<2 558
-dead reasons: [('timeout', 872), ('http_403', 806), ('http_404', 671), ('tls', 217), ('dns', 172), ('connect', 83), ('media_oversize', 75), ('not_playlist', 53), ('segment_http_403', 50), ('media_http_404', 48)]
-second attempt rescued: 326 streams (phase B) + 5 (phase A retry)
-channels: 6570 distinct in verified-best.m3u from 7240 feeds; stable.m3u=5770
-countries: 171; top [('us', 1696), ('in', 627), ('de', 303), ('se', 258), ('ru', 209), ('es', 194), ('it', 190), ('do', 187), ('ro', 158), ('fr', 153)]
+run 101 started 2026-12-16T13:48:56+00:00 took 16.2 min; 11548 unique urls
+entries=11548 kept=6791 (59%) slow=1397 (12%) dead=3360 (29%)
+kept: startup p50=1.39s p90=3.23s | ratio p50=6.9x p90=56.7x | kinds={'hls': 6629, 'dash': 57, 'direct': 105}
+slow: startup>=4s 1128, ratio<2 915
+dead reasons: [('timeout', 842), ('http_403', 795), ('http_404', 633), ('tls', 220), ('dns', 172), ('connect', 86), ('media_oversize', 69), ('not_playlist', 53), ('http_503', 52), ('segment_http_403', 49)]
+second attempt rescued: 532 streams (phase B) + 20 (phase A retry)
+channels: 6146 distinct in verified-best.m3u from 6791 feeds; stable.m3u=5753
+countries: 167; top [('us', 1700), ('in', 525), ('de', 266), ('se', 257), ('do', 203), ('es', 178), ('ru', 177), ('it', 160), ('br', 141), ('uk', 140)]
