@@ -53,18 +53,8 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_drama/live.livx/play
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_cooking/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="FreeTVLifestyle.il@SD" tvg-logo="https://cms.freetv.tv/uploads/lifestyle_139fcc1577.webp" group-title="Lifestyle",FreeTV Lifestyle
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_lifestyle/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="FreeTVMovies10Stars.il@SD" tvg-logo="https://antifriz.tv/storage/images/channel_logos/eea82b9c9355872e3b5d457aee38184c.png" group-title="Movies",FreeTV Movies 10 Stars
-https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_10/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="FreeTVMoviesAction.il@SD" tvg-logo="https://cms.freetv.tv/uploads/movies_action_a5e6590270.webp" group-title="Movies",FreeTV Movies Action
-https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_action/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="FreeTVMoviesComedy.il@SD" tvg-logo="https://cms.freetv.tv/uploads/movies_comedy_08ad949d19.webp" group-title="Movies",FreeTV Movies Comedy
-https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_comedy/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="FreeTVMoviesDrama.il@SD" tvg-logo="https://cms.freetv.tv/uploads/movies_drama_a61206165b.webp" group-title="Movies",FreeTV Movies Drama
-https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_drama/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="FreeTVMoviesFamily.il@SD" tvg-logo="https://cms.freetv.tv/uploads/movies_family_dba8c5d33e.png" group-title="Movies",FreeTV Movies Family
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_family/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="FreeTVMoviesFeelGood.il@SD" tvg-logo="https://antifriz.tv/storage/images/channel_logos/a120d1faf7d9b1335944a248a25844bf.png" group-title="Movies",FreeTV Movies Feel Good
-https://r.il.cdn-redge.media/livehls/oil/freetv/live/feel_good/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="FreeTVMoviesHorror.il@SD" tvg-logo="https://cms.freetv.tv/uploads/movies_horror_c9da326579.webp" group-title="Movies",FreeTV Movies Horror
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_horror/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="FreeTVMoviesIsraeli.il@SD" tvg-logo="https://cms.freetv.tv/uploads/movies_israeli_cba89b2f95.webp" group-title="Movies",FreeTV Movies Israeli
@@ -93,16 +83,14 @@ https://i24newshebrew-cdn.encoders.immergo.tv/master.m3u8
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/junior/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="KabbalahforthePeopleIsrael.il@SD" tvg-logo="https://i.imgur.com/VxAHOgr.png" group-title="Religious",Kabbalah for the People Israel (504p) [Not 24/7]
 https://edge3.uk.kab.tv/live/tv66-heb-high/playlist.m3u8
+#EXTINF:-1 tvg-id="Kan11.il@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Kan11Logo.svg/960px-Kan11Logo.svg.png" group-title="General",Kan 11 (1080p)
+https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="KanEducational.il@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/KanHinuchit.svg/960px-KanHinuchit.svg.png" group-title="Education",Kan Educational
 https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan_edu/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="KaraokeChannel.il@SD" tvg-logo="https://www.karaoketv.co.il/images/logo.png" group-title="Music",Karaoke Channel
-https://r.il.cdn-redge.media/livehls/oil/freetv/live/karaoke/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="Keshet12.il@SD" tvg-logo="https://i.imgur.com/fY3eakc.png" group-title="General",Keshet 12
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/keshet_12/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="KnessetChannel.il@SD" tvg-logo="https://i.imgur.com/QXB1jv8.png" group-title="Legislative",Knesset Channel
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/kneset/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="Logi.il@SD" tvg-logo="https://www.kidstv.co.il/wp-content/uploads/2024/07/logi-logo-1024x1024.png" group-title="Kids",Logi
-https://r.il.cdn-redge.media/livehls/oil/freetv/live/logi/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="Makan33.il@SD" tvg-logo="https://i.imgur.com/RVtQTed.png" group-title="News",Makan 33 (1080p)
 https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/makan/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="MusicIL.il@SD" tvg-logo="https://i.imgur.com/tTVOc31.png" group-title="Music",Music IL (720p)
@@ -135,8 +123,6 @@ https://d1yd8hohnldm33.cloudfront.net/out/v1/19dee23c2cc24f689bd4e1288661ee0c/in
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/vamos/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="VivaIstanbul.il@SD" tvg-logo="https://cdn.epg.one/img2/88006.png" group-title="General",Viva Istanbul (1080p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/viva_plus/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="VivaTelenovelas.il@SD" tvg-logo="https://static.g-cdn.app/streams/viva-il.png" group-title="Series",Viva Telenovelas (1080p)
-https://r.il.cdn-redge.media/livehls/oil/freetv/live/viva/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="Yalduti.il@SD" tvg-logo="https://i.imgur.com/gzEiHXT.png" group-title="Kids",Yalduti
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/yalduti/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="YaldutiSongs.il@SD" tvg-logo="https://i.imgur.com/cAo4Npm.png" group-title="Kids",Yalduti Songs
