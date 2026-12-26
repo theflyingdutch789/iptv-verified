@@ -5,3 +5,7 @@ http://edge02.cdn.omxx.net/live/ar/kw/xx/albawadi/index.m3u8
 http://edge02.cdn.omxx.net/live/ar/kw/xx/alrai/index.m3u8
 #EXTINF:-1 tvg-id="AlshahedTV.kw@SD" tvg-logo="https://i.imgur.com/aiK384O.png" group-title="Undefined",Alshahed TV (1080p)
 http://edge02.cdn.omxx.net/live/ar/kw/xx/alshahed/index.m3u8
+#EXTINF:-1 tvg-id="KTV1.kw@SD" tvg-logo="https://i.imgur.com/kG0d8Ay.png" group-title="General",KTV 1 (1080p)
+http://edge02.cdn.omxx.net/live/ar/kw/xx/kuwait_1/index.m3u8
+#EXTINF:-1 tvg-id="KTV2.kw@SD" tvg-logo="https://i.imgur.com/hB57mNh.png" group-title="Culture;News",KTV 2 (1080p)
+http://edge02.cdn.omxx.net/live/ar/kw/xx/kuwait_2/index.m3u8
