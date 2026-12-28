@@ -1,0 +1,3 @@
+#EXTM3U x-tvg-url="https://epg.kanya.io/us/guide.xml.gz"
+#EXTINF:-1 tvg-id="Madaniyat.kg@SD" tvg-logo="https://i.imgur.com/nMbzmos.png" group-title="Culture",Madaniyat
+https://stream.utrk.kg/tv/madanyat/playlist.m3u8
